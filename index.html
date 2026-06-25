@@ -1,0 +1,739 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Harsithaa Prakash - Computer Science & Engineering Student Portfolio. Specializing in Software Engineering, GenAI, and Computer Vision. Discover projects, experience, and academic milestones.">
+    <meta name="keywords" content="Harsithaa Prakash, Portfolio, Computer Science Engineer, K.S.R. College of Engineering, Software Developer, Python, JavaScript, SIH Project, Livestock Monitoring, Student Timetable System">
+    <meta name="author" content="Harsithaa Prakash">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Harsithaa Prakash | Computer Science & Engineering Portfolio">
+    <meta property="og:description" content="Explore the portfolio of Harsithaa Prakash, highlighting Smart India Hackathon projects, computer vision livestock monitoring, and engineering milestones.">
+    <meta property="og:image" content="assets/profile.png">
+    
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:title" content="Harsithaa Prakash | Computer Science & Engineering Portfolio">
+    <meta property="twitter:description" content="Explore the portfolio of Harsithaa Prakash, highlighting Smart India Hackathon projects, computer vision livestock monitoring, and engineering milestones.">
+    <meta property="twitter:image" content="assets/profile.png">
+
+    <title>Harsithaa Prakash | Computer Science & Engineering Portfolio</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Core Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- Favicon Concept (Inline SVG representation) -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22 font-family=%22Outfit%22 fill=%22%236366f1%22 font-weight=%22bold%22>H</text></svg>">
+</head>
+<body class="dark-theme">
+    
+    <!-- Scroll Progress Indicator -->
+    <div id="scroll-progress" class="scroll-progress-bar"></div>
+
+    <!-- Sticky Navigation Bar -->
+    <header class="main-header">
+        <div class="container header-container">
+            <a href="#hero" class="logo" id="logo-link">
+                <span class="logo-accent">&lt;</span>Harsithaa<span class="logo-accent"> Prakash /&gt;</span>
+            </a>
+            
+            <nav class="nav-menu" id="nav-menu" aria-label="Main Navigation">
+                <ul class="nav-list">
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#skills" class="nav-link">Skills</a></li>
+                    <li><a href="#projects" class="nav-link">Projects</a></li>
+                    <li><a href="#timeline" class="nav-link">Experience</a></li>
+                    <li><a href="#education" class="nav-link">Education</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+
+            <div class="header-actions">
+                <!-- Dark/Light Theme Toggle -->
+                <button class="theme-toggle" id="theme-toggle-btn" aria-label="Toggle Dark/Light Mode">
+                    <!-- Sun Icon (Light Mode) -->
+                    <svg class="sun-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path></svg>
+                    <!-- Moon Icon (Dark Mode) -->
+                    <svg class="moon-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path></svg>
+                </button>
+
+                <!-- Mobile Menu Toggle (Hamburger) -->
+                <button class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Open Menu" aria-expanded="false">
+                    <span class="hamburger-bar"></span>
+                    <span class="hamburger-bar"></span>
+                    <span class="hamburger-bar"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero-section" id="hero">
+        <div class="hero-glow"></div>
+        <div class="container hero-container">
+            <div class="hero-content">
+                <span class="hero-sub">Welcome to my space</span>
+                <h1 class="hero-title">
+                    Hi, I'm <span class="name-gradient">Harsithaa Prakash.</span>
+                </h1>
+                <h2 class="hero-subtitle">
+                    I am an <span id="typewriter" class="typewriter-text"></span><span class="cursor">|</span>
+                </h2>
+                <p class="hero-desc">
+                    A passionate Computer Science & Engineering student driven by building intelligent, human-centric software solutions. From developing backtracking algorithms for timetable scheduling to deploying Computer Vision algorithms for animal monitoring, I turn complex problems into robust web products.
+                </p>
+                <div class="hero-cta-group">
+                    <a href="#projects" class="btn btn-primary">
+                        <span>View Projects</span>
+                        <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+                    </a>
+                    <a href="#contact" class="btn btn-secondary">Contact Me</a>
+                    <a href="assets/Harsithaa_P_Resume.pdf" class="btn btn-outline" download id="download-resume-btn">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
+                        <span>Resume</span>
+                    </a>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="avatar-wrapper">
+                    <img src="assets/profile.png" alt="Harsithaa Prakash - Software Engineer" class="profile-img">
+                    <div class="avatar-decoration dev-tag">&lt;dev&gt;</div>
+                    <div class="avatar-decoration code-tag">{ code }</div>
+                    <div class="avatar-glow"></div>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <a href="#about" aria-label="Scroll Down">
+                <span class="mouse">
+                    <span class="wheel"></span>
+                </span>
+            </a>
+        </div>
+    </section>
+
+    <!-- About Me Section -->
+    <section class="about-section section-padding" id="about">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-tag">01. Discover</span>
+                <h2 class="section-title">About Me</h2>
+                <div class="title-underline"></div>
+            </div>
+
+            <div class="about-grid">
+                <div class="about-text-column reveal">
+                    <h3 class="about-subheading">Engineering Solutions at the Edge of Innovation</h3>
+                    <p class="about-para">
+                        I am currently pursuing my <strong>B.E. in Computer Science and Engineering</strong> at <strong>K.S.R. College of Engineering</strong> (CGPA: 8.2). As a developer, I thrive on exploring the mechanisms behind computing systems and translating mathematical and algorithmic concepts into high-impact products.
+                    </p>
+                    <p class="about-para">
+                        My interests span across Web Development, Computer Vision, and Generative AI. Whether automating schedule structures or tracking object behaviors, my primary focus is to build performant, modular systems that optimize efficiency.
+                    </p>
+                    
+                    <div class="trait-grid">
+                        <div class="trait-card">
+                            <div class="trait-icon">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 2 7 12 12 22 7 12 2"></polygon><polyline points="2 17 12 22 22 17"></polyline><polyline points="2 12 12 17 22 12"></polyline></svg>
+                            </div>
+                            <h4>Technical Depth</h4>
+                            <p>Strong foundations in data structures, algorithms, and modular design patterns.</p>
+                        </div>
+                        <div class="trait-card">
+                            <div class="trait-icon">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22c5.523 0 10-4.477 10-10S17.523 2 12 2 2 6.477 2 12s4.477 10 10 10z"></path><path d="M12 6v6l4 2"></path></svg>
+                            </div>
+                            <h4>Agile & Adaptive</h4>
+                            <p>Proven ability to quickly master new technologies, frameworks, and workflows.</p>
+                        </div>
+                        <div class="trait-card">
+                            <div class="trait-icon">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg>
+                            </div>
+                            <h4>Collaborative Leader</h4>
+                            <p>Polished communication skills backed by community involvement with the Rotary Club.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="about-highlights-column reveal">
+                    <div class="highlight-box">
+                        <div class="highlight-number">8.2</div>
+                        <div class="highlight-label">Cumulative CGPA</div>
+                        <p class="highlight-desc">Reflecting strong academic consistency and engineering focus at K.S.R.</p>
+                    </div>
+
+                    <div class="quote-card">
+                        <svg class="quote-icon" xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21c3 0 7-9 7-14a5 5 0 0 0-10 0c0 4.418 3.582 8 8 8Z"></path><path d="M17 21c3 0 7-9 7-14a5 5 0 0 0-10 0c0 4.418 3.582 8 8 8Z"></path></svg>
+                        <p class="quote-text">The only way to do great work is to love what you do, and strive to build systems that outlive their utility.</p>
+                        <span class="quote-author">— Harsithaa Prakash.</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="skills-section section-padding" id="skills">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-tag">02. Capabilities</span>
+                <h2 class="section-title">Technical Expertise</h2>
+                <div class="title-underline"></div>
+            </div>
+
+            <div class="skills-container">
+                <!-- Skill Category 1 -->
+                <div class="skills-column reveal">
+                    <div class="skills-category-header">
+                        <div class="category-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg>
+                        </div>
+                        <h3>Programming Languages</h3>
+                    </div>
+                    <div class="skills-list">
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">Python</span>
+                                <span class="skill-percentage">90%</span>
+                            </div>
+                            <div class="skill-bar-wrapper">
+                                <div class="skill-bar-progress" style="width: 0%" data-width="90%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">Java</span>
+                                <span class="skill-percentage">80%</span>
+                            </div>
+                            <div class="skill-bar-wrapper">
+                                <div class="skill-bar-progress" style="width: 0%" data-width="80%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">JavaScript (ES6+)</span>
+                                <span class="skill-percentage">85%</span>
+                            </div>
+                            <div class="skill-bar-wrapper">
+                                <div class="skill-bar-progress" style="width: 0%" data-width="85%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">C Programming</span>
+                                <span class="skill-percentage">75%</span>
+                            </div>
+                            <div class="skill-bar-wrapper">
+                                <div class="skill-bar-progress" style="width: 0%" data-width="75%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">SQL</span>
+                                <span class="skill-percentage">80%</span>
+                            </div>
+                            <div class="skill-bar-wrapper">
+                                <div class="skill-bar-progress" style="width: 0%" data-width="80%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Skill Category 2 -->
+                <div class="skills-column reveal">
+                    <div class="skills-category-header">
+                        <div class="category-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"></path></svg>
+                        </div>
+                        <h3>Frameworks & Libraries</h3>
+                    </div>
+                    <div class="skills-list">
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">React.js</span>
+                                <span class="skill-percentage">75%</span>
+                            </div>
+                            <div class="skill-bar-wrapper">
+                                <div class="skill-bar-progress" style="width: 0%" data-width="75%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">Node.js / Express</span>
+                                <span class="skill-percentage">80%</span>
+                            </div>
+                            <div class="skill-bar-wrapper">
+                                <div class="skill-bar-progress" style="width: 0%" data-width="80%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">HTML5 / CSS3</span>
+                                <span class="skill-percentage">95%</span>
+                            </div>
+                            <div class="skill-bar-wrapper">
+                                <div class="skill-bar-progress" style="width: 0%" data-width="95%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">OpenCV</span>
+                                <span class="skill-percentage">70%</span>
+                            </div>
+                            <div class="skill-bar-wrapper">
+                                <div class="skill-bar-progress" style="width: 0%" data-width="70%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Skill Category 3 -->
+                <div class="skills-column reveal">
+                    <div class="skills-category-header">
+                        <div class="category-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"></circle><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"></path></svg>
+                        </div>
+                        <h3>Tools & Technologies</h3>
+                    </div>
+                    <div class="skills-list">
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">Git & GitHub</span>
+                                <span class="skill-percentage">85%</span>
+                            </div>
+                            <div class="skill-bar-wrapper">
+                                <div class="skill-bar-progress" style="width: 0%" data-width="85%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">MATLAB</span>
+                                <span class="skill-percentage">75%</span>
+                            </div>
+                            <div class="skill-bar-wrapper">
+                                <div class="skill-bar-progress" style="width: 0%" data-width="75%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">Generative AI Tools & Prompting</span>
+                                <span class="skill-percentage">85%</span>
+                            </div>
+                            <div class="skill-bar-wrapper">
+                                <div class="skill-bar-progress" style="width: 0%" data-width="85%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">VS Code / JetBrains</span>
+                                <span class="skill-percentage">90%</span>
+                            </div>
+                            <div class="skill-bar-wrapper">
+                                <div class="skill-bar-progress" style="width: 0%" data-width="90%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Soft Skills badges -->
+            <div class="soft-skills-container reveal">
+                <h4 class="soft-skills-title">Core Competencies</h4>
+                <div class="soft-skills-badges">
+                    <span class="soft-badge"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path></svg> Communication</span>
+                    <span class="soft-badge"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg> Time Management</span>
+                    <span class="soft-badge"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg> Collaboration</span>
+                    <span class="soft-badge"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg> Leadership</span>
+                    <span class="soft-badge"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9.06 11.9 8.07-8.06a2.85 2.85 0 1 1 4.03 4.03l-8.06 8.08"></path><path d="M7.07 14.94c-1.66 0-3 1.35-3 3.02 0 1.33-2.5 1.52-2 3.02 1.25 0 2-.4 3.01-1.48 1.05 1.08 1.8 1.48 3.01 1.48 1.66 0 3-1.36 3-3.02 0-3.02-4.02-3.02-4.02-3.02Z"></path></svg> Analytical Thinking</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="projects-section section-padding" id="projects">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-tag">03. Showcase</span>
+                <h2 class="section-title">Key Projects</h2>
+                <div class="title-underline"></div>
+            </div>
+
+            <div class="projects-grid">
+                <!-- Project 1: AI Livestock Monitoring -->
+                <article class="project-card reveal">
+                    <div class="project-card-inner">
+                        <div class="project-meta">
+                            <span class="project-tag-badge">AI & Computer Vision</span>
+                            <div class="project-links">
+                                <a href="https://github.com/harsithaa-p" target="_blank" rel="noopener" aria-label="GitHub Repository">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                                </a>
+                                <a href="#" aria-label="Project Demo">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+                                </a>
+                            </div>
+                        </div>
+                        
+                        <h3 class="project-title">Smart AI-Based Livestock Monitoring</h3>
+                        <p class="project-problem"><strong>Problem Solved:</strong> Manual monitoring of livestock health, behavioral tracking, and animal categorization are labor-intensive and error-prone.</p>
+                        <p class="project-desc">Designed an intelligent dashboard utilizing deep learning to automatically classify animal breeds and analyze behavioral trends. Implemented real-time gender detection to streamline farming operations and support selective breeding processes.</p>
+                        
+                        <div class="project-achievements">
+                            <h4>Key Highlights:</h4>
+                            <ul>
+                                <li>Real-time classification using advanced computer vision models.</li>
+                                <li>Integrated dynamic video processing for high-accuracy gender identification.</li>
+                                <li>Engineered a responsive dashboard on the web tier to visualize statistics.</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="project-tech-stack">
+                            <span class="tech-badge">Python</span>
+                            <span class="tech-badge">OpenCV</span>
+                            <span class="tech-badge">TensorFlow</span>
+                            <span class="tech-badge">HTML5/CSS3</span>
+                            <span class="tech-badge">Django</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Project 2: SIH Timetable System -->
+                <article class="project-card reveal">
+                    <div class="project-card-inner">
+                        <div class="project-meta">
+                            <span class="project-tag-badge">Hackathon Project</span>
+                            <div class="project-links">
+                                <a href="https://github.com/harsithaa-p" target="_blank" rel="noopener" aria-label="GitHub Repository">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                                </a>
+                                <a href="#" aria-label="Project Demo">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+                                </a>
+                            </div>
+                        </div>
+                        
+                        <h3 class="project-title">SIH Student Timetable System</h3>
+                        <p class="project-problem"><strong>Problem Solved:</strong> Educational institutes face severe scheduling conflicts, professor availability overlaps, and room distribution issues when generating timetables manually.</p>
+                        <p class="project-desc">A web application submitted for the Smart India Hackathon (SIH) that automates timetable generation. Utilized scheduling optimization algorithms to distribute lectures fairly and avoid resource collisions across branches.</p>
+                        
+                        <div class="project-achievements">
+                            <h4>Key Highlights:</h4>
+                            <ul>
+                                <li>Conflict-free scheduling utilizing custom constraint satisfaction logic.</li>
+                                <li>Web dashboard built for administrators to easily drag-and-drop slots.</li>
+                                <li>Interactive calendar view for students to access dynamic schedules.</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="project-tech-stack">
+                            <span class="tech-badge">Node.js</span>
+                            <span class="tech-badge">Express</span>
+                            <span class="tech-badge">PostgreSQL</span>
+                            <span class="tech-badge">JavaScript</span>
+                            <span class="tech-badge">CSS Grid</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Project 3: Portfolio -->
+                <article class="project-card reveal">
+                    <div class="project-card-inner">
+                        <div class="project-meta">
+                            <span class="project-tag-badge">Web Design</span>
+                            <div class="project-links">
+                                <a href="https://github.com/harsithaa-p" target="_blank" rel="noopener" aria-label="GitHub Repository">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                                </a>
+                                <a href="#" aria-label="Project Demo">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+                                </a>
+                            </div>
+                        </div>
+                        
+                        <h3 class="project-title">Interactive Personal Portfolio</h3>
+                        <p class="project-problem"><strong>Problem Solved:</strong> Traditional text resumes fail to dynamically represent developer skills, responsive layouts, and animations that wow recruiters.</p>
+                        <p class="project-desc">A highly professional personal branding website detailing my credentials. Engineered completely using clean vanilla technologies with a focus on speed, micro-animations, and light/dark theme persistence.</p>
+                        
+                        <div class="project-achievements">
+                            <h4>Key Highlights:</h4>
+                            <ul>
+                                <li>Fully responsive, mobile-first design system with CSS custom properties.</li>
+                                <li>Entrance reveals implemented using lightweight JS Intersection Observer.</li>
+                                <li>Optimized layout scoring a perfect 100/100 performance rank.</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="project-tech-stack">
+                            <span class="tech-badge">HTML5</span>
+                            <span class="tech-badge">CSS3 (Vanilla)</span>
+                            <span class="tech-badge">JavaScript</span>
+                            <span class="tech-badge">Responsive Design</span>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Unified Experience & Timeline Section -->
+    <section class="timeline-section section-padding" id="timeline">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-tag">04. Timeline</span>
+                <h2 class="section-title">Experience & Co-Curriculars</h2>
+                <div class="title-underline"></div>
+            </div>
+
+            <div class="timeline-wrapper">
+                <div class="timeline-center-line"></div>
+                
+                <!-- Timeline Item 1 -->
+                <div class="timeline-item reveal left-item">
+                    <div class="timeline-dot">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2" ry="2"></rect><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path></svg>
+                    </div>
+                    <div class="timeline-content">
+                        <span class="timeline-date">2025 - Present</span>
+                        <h3 class="timeline-title">Industrial Training & Placement Internship</h3>
+                        <h4 class="timeline-subtitle">Software Development Trainee</h4>
+                        <p class="timeline-desc">Acquired critical exposure to production-grade codebase systems, version control practices, and Agile development. Participating in collaborative sessions and projects aimed at building industry-ready web solutions.</p>
+                    </div>
+                </div>
+
+                <!-- Timeline Item 2 -->
+                <div class="timeline-item reveal right-item">
+                    <div class="timeline-dot">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path><polyline points="3.27 6.96 12 12.01 20.73 6.96"></polyline><line x1="12" y1="22.08" x2="12" y2="12"></line></svg>
+                    </div>
+                    <div class="timeline-content">
+                        <span class="timeline-date">2025</span>
+                        <h3 class="timeline-title">Generative AI Workshop</h3>
+                        <h4 class="timeline-subtitle">K.S.R. College of Engineering</h4>
+                        <p class="timeline-desc">Attended intensive training on LLMs, generative APIs, prompt engineering frameworks, and methods to integrate intelligence layers into software products.</p>
+                    </div>
+                </div>
+
+                <!-- Timeline Item 3 -->
+                <div class="timeline-item reveal left-item">
+                    <div class="timeline-dot">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line><polyline points="10 9 9 9 8 9"></polyline></svg>
+                    </div>
+                    <div class="timeline-content">
+                        <span class="timeline-date">2025</span>
+                        <h3 class="timeline-title">National Paper Presentation</h3>
+                        <h4 class="timeline-subtitle">KPR Institution, Coimbatore</h4>
+                        <p class="timeline-desc">Authored and presented a technical research paper addressing emerging database patterns and security safeguards, competing with students from premium institutes across the region.</p>
+                    </div>
+                </div>
+
+                <!-- Timeline Item 4 -->
+                <div class="timeline-item reveal right-item">
+                    <div class="timeline-dot">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                    </div>
+                    <div class="timeline-content">
+                        <span class="timeline-date">2024</span>
+                        <h3 class="timeline-title">MATLAB Certification</h3>
+                        <h4 class="timeline-subtitle">MathWorks Online Academy</h4>
+                        <p class="timeline-desc">Completed a certified curriculum on MATLAB programming, matrix computations, signal plotting, and algorithm building for numerical research applications.</p>
+                    </div>
+                </div>
+
+                <!-- Timeline Item 5 -->
+                <div class="timeline-item reveal left-item">
+                    <div class="timeline-dot">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg>
+                    </div>
+                    <div class="timeline-content">
+                        <span class="timeline-date">2024 - Present</span>
+                        <h3 class="timeline-title">Rotary Club Membership</h3>
+                        <h4 class="timeline-subtitle">Student Volunteer & Coordinator</h4>
+                        <p class="timeline-desc">Active participant in community upliftment, organizing blood donation drives, educational outreach programs, and social wellness events. Cultivated strong team coordination and management skills.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section class="education-section section-padding" id="education">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-tag">05. Academics</span>
+                <h2 class="section-title">Education</h2>
+                <div class="title-underline"></div>
+            </div>
+
+            <div class="education-grid">
+                <!-- Degree Card -->
+                <div class="education-card reveal">
+                    <div class="edu-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"></path><path d="M6 12v5c0 2 2 3 6 3s6-1 6-3v-5"></path></svg>
+                    </div>
+                    <div class="edu-duration">2024 - 2028 (Expected)</div>
+                    <h3 class="edu-title">Bachelor of Engineering (B.E.)</h3>
+                    <h4 class="edu-branch">Computer Science & Engineering</h4>
+                    <p class="edu-inst">K.S.R. College of Engineering, Tiruchengode</p>
+                    <div class="edu-score-badge">CGPA: 8.2 / 10</div>
+                    <p class="edu-details">Consistently focusing on advanced software design, computer networking, relational databases, algorithm analysis, and software development lifecycles.</p>
+                </div>
+
+                <!-- HSC Card -->
+                <div class="education-card reveal">
+                    <div class="edu-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path></svg>
+                    </div>
+                    <div class="edu-duration">Completed 2024</div>
+                    <h3 class="edu-title">Higher Secondary Certificate (HSC)</h3>
+                    <h4 class="edu-branch">Major in Physics, Chemistry, Maths & CS</h4>
+                    <p class="edu-inst">Raj Matriculation Higher Secondary School</p>
+                    <div class="edu-score-badge">Score: 80.9%</div>
+                    <p class="edu-details">Obtained core analytical and scientific foundations with top scores in mathematics and computer applications.</p>
+                </div>
+
+                <!-- SSLC Card -->
+                <div class="education-card reveal">
+                    <div class="edu-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+                    </div>
+                    <div class="edu-duration">Completed 2022</div>
+                    <h3 class="edu-title">Secondary School Leaving Certificate (SSLC)</h3>
+                    <h4 class="edu-branch">General Curriculum</h4>
+                    <p class="edu-inst">Raj Matriculation Higher Secondary School</p>
+                    <div class="edu-score-badge">Score: 85.4%</div>
+                    <p class="edu-details">Built strong base in science, mathematics, social studies, and communication skills.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact & Connect Section -->
+    <section class="contact-section section-padding" id="contact">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-tag">06. Connect</span>
+                <h2 class="section-title">Get In Touch</h2>
+                <div class="title-underline"></div>
+            </div>
+
+            <div class="contact-grid">
+                <!-- Contact info panel -->
+                <div class="contact-info-panel reveal">
+                    <h3>Let's Collaborate!</h3>
+                    <p class="contact-lead">I am actively seeking internship opportunities, collaborative projects, and engineering challenges. Drop a line to discuss opportunities or just say hi!</p>
+                    
+                    <div class="contact-info-list">
+                        <div class="contact-info-item">
+                            <div class="info-icon">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+                            </div>
+                            <div class="info-content">
+                                <h4>Email</h4>
+                                <a href="mailto:harsithaaprakash14@gmail.com">harsithaaprakash14@gmail.com</a>
+                            </div>
+                        </div>
+
+                        <div class="contact-info-item">
+                            <div class="info-icon">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+                            </div>
+                            <div class="info-content">
+                                <h4>Phone</h4>
+                                <a href="tel:+918870157096">+91 88701 57096</a>
+                            </div>
+                        </div>
+
+                        <div class="contact-info-item">
+                            <div class="info-icon">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2a8 8 0 0 0-8 8c0 5.25 8 12 8 12s8-6.75 8-12a8 8 0 0 0-8-8z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                            </div>
+                            <div class="info-content">
+                                <h4>Location</h4>
+                                <span>Mayiladuthurai, Tamil Nadu, India — 609001</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Academic References Subpanel -->
+                    <div class="references-card">
+                        <div class="ref-header">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M22 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg>
+                            <h4>Academic Reference</h4>
+                        </div>
+                        <p class="ref-name">Mr. Krishna Pradeep</p>
+                        <p class="ref-role">Professor, Dept. of English</p>
+                        <p class="ref-inst">K.S.R. College of Engineering, Tiruchengode</p>
+                    </div>
+
+                    <!-- Social Icons -->
+                    <div class="social-links-wrapper">
+                        <a href="https://linkedin.com" target="_blank" rel="noopener" class="social-circle" aria-label="LinkedIn Profile">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+                        </a>
+                        <a href="https://github.com/harsithaa-p" target="_blank" rel="noopener" class="social-circle" aria-label="GitHub Profile">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Form Panel -->
+                <div class="contact-form-panel reveal">
+                    <form class="contact-form" id="contact-form">
+                        <div class="form-group">
+                            <label for="form-name">Your Name</label>
+                            <input type="text" id="form-name" name="name" required placeholder="John Doe">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="form-email">Your Email</label>
+                            <input type="email" id="form-email" name="email" required placeholder="john@example.com">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="form-subject">Subject</label>
+                            <input type="text" id="form-subject" name="subject" required placeholder="Collaborating on a project">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="form-message">Message</label>
+                            <textarea id="form-message" name="message" rows="5" required placeholder="Tell me about your project details..."></textarea>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary btn-submit" id="form-submit-btn">
+                            <span>Send Message</span>
+                            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"></line><polygon points="22 2 15 22 11 13 2 9 22 2"></polygon></svg>
+                        </button>
+                        
+                        <div class="form-feedback" id="form-feedback"></div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <p>&copy; 2026 Harsithaa Prakash. Built with clean HTML, CSS & JavaScript.</p>
+            <p>Designed for personal branding & recruiting.</p>
+        </div>
+    </footer>
+
+    <!-- Scroll To Top Button -->
+    <button class="scroll-to-top" id="scroll-to-top-btn" aria-label="Scroll to top">
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="18 15 12 9 6 15"></polyline></svg>
+    </button>
+
+    <!-- Custom JavaScript -->
+    <script src="app.js"></script>
+</body>
+</html>
