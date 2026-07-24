@@ -1,136 +1,170 @@
 <div align="center">
 
-# Harsithaa Prakash â€” Portfolio
+<img src="https://capsule-render.vercel.app/api?type=waving&color=6366f1&height=200&section=header&text=Harsithaa%20Prakash&fontSize=50&fontColor=ffffff&fontAlignY=35&desc=Computer%20Science%20%26%20Engineering%20Portfolio&descAlignY=55&descSize=20" width="100%"/>
 
-### Computer Science & Engineering Student | Software Developer | GenAI & Computer Vision Enthusiast
+<br/>
 
-[![Live Portfolio](https://img.shields.io/badge/Live%20Portfolio-View%20Now-6366f1?style=for-the-badge&logo=githubpages&logoColor=white)](https://harsithaaprakash14-bit.github.io/portfolio/)
-[![GitHub](https://img.shields.io/badge/GitHub-harsithaaprakash14--bit-181717?style=for-the-badge&logo=github)](https://github.com/harsithaaprakash14-bit)
+[![Portfolio](https://img.shields.io/badge/ðŸŒ%20Live%20Portfolio-Visit%20Now-6366f1?style=for-the-badge&logoColor=white)](https://harsithaaprakash14-bit.github.io/portfolio/)
+[![GitHub](https://img.shields.io/badge/GitHub-harsithaaprakash14--bit-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/harsithaaprakash14-bit)
+[![Last Commit](https://img.shields.io/github/last-commit/harsithaaprakash14-bit/portfolio?style=for-the-badge&color=6366f1)](https://github.com/harsithaaprakash14-bit/portfolio/commits/main)
+[![Repo Size](https://img.shields.io/github/repo-size/harsithaaprakash14-bit/portfolio?style=for-the-badge&color=6366f1)](https://github.com/harsithaaprakash14-bit/portfolio)
 
 </div>
 
 ---
 
-## About This Repository
+## ðŸ‘©â€ðŸ’» About This Project
 
-This repository contains the source code for my **personal developer portfolio website** â€” a fully responsive, single-page application showcasing my skills, projects, experience, and academic journey.
+> *"A passionate Computer Science & Engineering student driven by building intelligent, human-centric software solutions."*
 
-Built entirely with **vanilla HTML, CSS, and JavaScript** â€” no frameworks, no dependencies, just clean modern web development.
+This repository contains the full source code of my **personal developer portfolio website** â€” a pixel-perfect, fully responsive single-page application showcasing my skills, featured projects, academic milestones, and professional background.
 
----
-
-## Live Demo
-
-**URL:** https://harsithaaprakash14-bit.github.io/portfolio/
+Built entirely from scratch using **vanilla HTML5, CSS3, and JavaScript** â€” no frameworks, no libraries, pure craft.
 
 ---
 
-## Features
+## ðŸŒ Live Demo
 
-- **Dark / Light Theme Toggle** â€” Persistent theme switching with smooth transitions
-- **Typewriter Animation** â€” Dynamic hero text with rotating role titles
-- **Scroll Progress Indicator** â€” Visual reading progress bar at the top
-- **Reveal on Scroll** â€” Sections animate into view as you scroll
-- **Mobile Responsive** â€” Hamburger menu and adaptive layout for all screen sizes
-- **Resume Download** â€” Direct PDF resume download button
-- **SEO Optimized** â€” Open Graph, Twitter Card meta tags, and semantic HTML
+<div align="center">
+
+**ðŸ”— [https://harsithaaprakash14-bit.github.io/portfolio/](https://harsithaaprakash14-bit.github.io/portfolio/)**
+
+</div>
 
 ---
 
-## Sections
+## âœ¨ Features
 
-| Section | Description |
+| Feature | Description |
 |---|---|
-| Hero | Intro with typewriter effect and CTA buttons |
-| About | Background, CGPA, interests, and traits |
-| Skills | Tech stack grouped by category |
-| Projects | Featured projects with descriptions |
-| Experience | Timeline of academic and tech milestones |
-| Education | College and academic achievements |
-| Contact | Email and social media links |
+| ðŸŒ— **Dark / Light Theme** | Persistent theme toggle with smooth CSS transitions |
+| âŒ¨ï¸ **Typewriter Animation** | Hero section with rotating role titles |
+| ðŸ“Š **Scroll Progress Bar** | Visual reading progress indicator at the top |
+| ðŸŽ¬ **Reveal on Scroll** | Sections animate into view on scroll using Intersection Observer |
+| ðŸ“± **Fully Responsive** | Mobile-first design with hamburger navigation |
+| ðŸ“„ **Resume Download** | One-click downloadable PDF resume |
+| ðŸ” **SEO Optimized** | Open Graph, Twitter Card meta tags, semantic HTML5 |
+| âš¡ **Zero Dependencies** | No npm, no build step â€” pure browser-native code |
 
 ---
 
-## Tech Stack
+## ðŸ› ï¸ Tech Stack
 
-| Technology | Role |
-|---|---|
-| HTML5 | Structure and semantic markup |
-| CSS3 | Styling, animations, dark/light themes |
-| Vanilla JavaScript | Interactivity, typewriter, scroll effects |
-| Google Fonts | Inter and Outfit typefaces |
-| GitHub Pages | Hosting and deployment |
+<div align="center">
+
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Google Fonts](https://img.shields.io/badge/Google%20Fonts-4285F4?style=for-the-badge&logo=google&logoColor=white)
+![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-222222?style=for-the-badge&logo=githubpages&logoColor=white)
+
+</div>
 
 ---
 
-## Project Structure
+## ðŸ“‘ Portfolio Sections
+
+`
+â”Œâ”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”
+â”‚  ðŸ   HERO         Intro Â· Typewriter Â· CTA       â”‚
+â”‚  ðŸ‘¤  ABOUT        Background Â· CGPA Â· Interests  â”‚
+â”‚  âš™ï¸  SKILLS       Tech stack by category         â”‚
+â”‚  ðŸš€  PROJECTS     Featured builds & demos        â”‚
+â”‚  ðŸ“…  EXPERIENCE   Timeline of milestones         â”‚
+â”‚  ðŸŽ“  EDUCATION    College Â· Achievements         â”‚
+â”‚  ðŸ“¬  CONTACT      Email Â· Social links           â”‚
+â””â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”˜
+`
+
+---
+
+## ðŸ“ Project Structure
 
 `
 portfolio/
-|
-|-- index.html              # Main single-page HTML
-|-- style.css               # All styles, themes, and animations
-|-- app.js                  # Typewriter, scroll effects, theme toggle
-|-- assets/
-|   |-- profile.png         # Profile photo
-|   |-- Harsithaa_P_Resume.pdf  # Downloadable resume
-|-- .gitignore
-|-- README.md
+â”‚
+â”œâ”€â”€ ðŸ“„ index.html                  â† Single-page HTML (all sections)
+â”œâ”€â”€ ðŸŽ¨ style.css                   â† Styles, themes & animations
+â”œâ”€â”€ âš¡ app.js                      â† Typewriter, scroll, theme logic
+â”‚
+â”œâ”€â”€ ðŸ“¦ assets/
+â”‚   â”œâ”€â”€ ðŸ–¼ï¸  profile.png            â† Profile photograph
+â”‚   â””â”€â”€ ðŸ“„ Harsithaa_P_Resume.pdf  â† Downloadable resume
+â”‚
+â”œâ”€â”€ ðŸš« .gitignore
+â””â”€â”€ ðŸ“– README.md
 `
 
 ---
 
-## About Me
-
-I am pursuing my **B.E. in Computer Science and Engineering** at **K.S.R. College of Engineering** (CGPA: 8.2).
-
-My interests span:
-- Web Development
-- Computer Vision
-- Generative AI
-
-From developing **backtracking algorithms for timetable scheduling** to deploying **Computer Vision models for animal monitoring**, I turn complex problems into robust software solutions.
-
----
-
-## Getting Started Locally
+## ðŸš€ Getting Started
 
 `ash
-# Clone the repo
+# 1. Clone the repository
 git clone https://github.com/harsithaaprakash14-bit/portfolio.git
 
-# Open in browser
+# 2. Navigate into the project
 cd portfolio
+
+# 3. Open in your browser
+# Windows:
 start index.html
+
+# macOS:
+open index.html
+
+# Linux:
+xdg-open index.html
 `
 
-No build tools or npm needed â€” just open and go!
+> No build tools, no npm install, no configuration needed. Just open and go!
 
 ---
 
-## Deployment
+## ðŸš¢ Deployment
 
 This portfolio is deployed via **GitHub Pages** from the main branch.
 
-Any push to main automatically updates the live site at:
-https://harsithaaprakash14-bit.github.io/portfolio/
+| Property | Value |
+|---|---|
+| Hosting | GitHub Pages |
+| Branch | main |
+| Auto-deploy | On every push to main |
+| Live URL | https://harsithaaprakash14-bit.github.io/portfolio/ |
 
 ---
 
-## Author
+## ðŸŽ“ About Me
 
-**Harsithaa Prakash**
-- Portfolio: https://harsithaaprakash14-bit.github.io/portfolio/
-- GitHub: https://github.com/harsithaaprakash14-bit
+- ðŸ« **College:** K.S.R. College of Engineering
+- ðŸ“š **Degree:** B.E. in Computer Science and Engineering
+- ðŸ“Š **CGPA:** 8.2
+- ðŸ’¡ **Interests:** Web Development Â· Computer Vision Â· Generative AI
+- ðŸ† **Highlights:** Smart India Hackathon participant Â· Computer Vision livestock monitoring Â· Backtracking timetable scheduler
 
 ---
 
-## License
+## ðŸ“¬ Connect With Me
+
+<div align="center">
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-6366f1?style=for-the-badge&logo=firefox&logoColor=white)](https://harsithaaprakash14-bit.github.io/portfolio/)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/harsithaaprakash14-bit)
+
+</div>
+
+---
+
+## ðŸ“„ License
 
 This project is open source and available under the [MIT License](LICENSE).
 
 ---
 
 <div align="center">
-  <sub>Designed and built with passion by Harsithaa Prakash</sub>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=6366f1&height=100&section=footer" width="100%"/>
+
+*Designed & built with â¤ï¸ by **Harsithaa Prakash***
+
 </div>
