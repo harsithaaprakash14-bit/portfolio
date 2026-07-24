@@ -157,11 +157,6 @@ document.addEventListener('DOMContentLoaded', () => {
         entries.forEach(entry => {
             if (entry.isIntersecting) {
                 entry.target.classList.add('active');
-                
-                // If it is the skills section, animate the progress bars
-                if (entry.target.id === 'skills' || entry.target.contains(document.querySelector('.skills-container'))) {
-                    animateSkillBars();
-                }
             }
         });
     }, {
@@ -172,6 +167,26 @@ document.addEventListener('DOMContentLoaded', () => {
     revealElements.forEach(element => {
         revealObserver.observe(element);
     });
+
+    // Dedicated observer for skill bars animation
+    const skillsSection = document.getElementById('skills');
+    let skillBarsAnimated = false;
+
+    const skillBarObserver = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting && !skillBarsAnimated) {
+                skillBarsAnimated = true;
+                animateSkillBars();
+            }
+        });
+    }, {
+        threshold: 0.1,
+        rootMargin: '0px 0px -50px 0px'
+    });
+
+    if (skillsSection) {
+        skillBarObserver.observe(skillsSection);
+    }
 
     // Intersection Observer for Active Nav Link highlighting
     const navObserverOptions = {
